@@ -1,40 +1,15 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" width="600" alt="Abhishek Barali, agentic AI developer"></picture>
+<p><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/name-phone-dark.svg"><source media="(max-width: 620px), (min-width: 768px) and (max-width: 900px)" srcset="assets/name-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" width="100%" alt="Hi, I’m Abhishek. I’m an agentic AI developer. I build AI agents that hold up in the real world."></picture></p>
+
+<p>
+<a href="mailto:abhibidut@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="34" alt="Email me"></picture></a>
+<a href="https://www.linkedin.com/in/abhishek-barali/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>
+<a href="https://arxiv.org/abs/2610.30997"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-paper-dark.svg"><img src="assets/link-paper-light.svg" height="34" alt="My paper on arXiv"></picture></a>
+<a href="https://www.abhishekbarali.com.np/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="34" alt="Website"></picture></a>
+<a href="https://huggingface.co/AbhishekBarali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-huggingface-dark.svg"><img src="assets/link-huggingface-light.svg" height="34" alt="Hugging Face"></picture></a>
 </p>
 
-<p align="center">
-<a href="https://www.abhishekbarali.com.np/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="36" alt="Website"></picture></a>
-<a href="https://huggingface.co/AbhishekBarali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-huggingface-dark.svg"><img src="assets/link-huggingface-light.svg" height="36" alt="Hugging Face"></picture></a>
-<a href="https://www.linkedin.com/in/abhishek-barali/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
-<a href="mailto:abhibidut@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="36" alt="Email"></picture></a>
-</p>
+<p><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/about-phone-dark.svg"><source media="(max-width: 620px), (min-width: 768px) and (max-width: 900px)" srcset="assets/about-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="I have hands-on experience with model integration, tool use, multi-agent systems and voice. I fine-tune and evaluate LLMs, build web, desktop and mobile apps, and run the cloud infrastructure behind them."></picture></p>
 
-### `❯ shipped`
+<p><a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/card-skills-phone-dark.svg"><source media="(max-width: 620px), (min-width: 768px) and (max-width: 900px)" srcset="assets/card-skills-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-skills-dark.svg"><img src="assets/card-skills-light.svg" width="100%" align="top" alt="awesome-gamedev-agent-skills: 19,120 GitHub stars. 82 skills that teach coding agents how to make games."></picture></a><a href="https://github.com/AbhishekBarali/SpeakoFlow"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/card-speakoflow-phone-dark.svg"><source media="(max-width: 620px), (min-width: 768px) and (max-width: 900px)" srcset="assets/card-speakoflow-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-speakoflow-dark.svg"><img src="assets/card-speakoflow-light.svg" width="100%" align="top" alt="SpeakoFlow: 9,232 app downloads. A free voice agent that can read your screen and write in any app."></picture></a><a href="https://huggingface.co/SpeakoFlow/speakoflow-mini"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/card-mini-phone-dark.svg"><source media="(max-width: 620px), (min-width: 768px) and (max-width: 900px)" srcset="assets/card-mini-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-mini-dark.svg"><img src="assets/card-mini-light.svg" width="100%" align="top" alt="SpeakoFlow Mini: 48,620 model downloads. My own small model. Cleans up speech better than one 11 times its size."></picture></a></p>
 
-<p align="center">
-<a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills">
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/card-skills-phone.svg">
-  <img src="assets/card-skills.svg" width="100%" alt="awesome-gamedev-agent-skills: 19,062 GitHub stars, 2.7M skill installs. 82 skills for Claude Code, Codex and Cursor. Agents build a game, play it and improve it.">
-</picture>
-</a>
-</p>
-
-<p align="center">
-<a href="https://huggingface.co/SpeakoFlow/speakoflow-mini"><picture><source media="(max-width: 767px)" srcset="assets/card-mini-phone.svg"><source media="(max-width: 1299px)" srcset="assets/card-mini.svg"><img src="assets/card-mini-half.svg" alt="SpeakoFlow Mini: 48,406 model downloads. A 0.8B model I fine-tuned to clean up speech. It beats a model 11 times its size at this task."></picture></a><a href="https://github.com/AbhishekBarali/SpeakoFlow"><picture><source media="(max-width: 767px)" srcset="assets/card-speakoflow-phone.svg"><source media="(max-width: 1299px)" srcset="assets/card-speakoflow.svg"><img src="assets/card-speakoflow-half.svg" alt="SpeakoFlow: 9,217 app downloads. A voice agent for Windows, macOS and Linux that can read your screen, search the web, take meeting notes and write in any app."></picture></a>
-</p>
-
-### `❯ how I work`
-
-I run many coding agents at once. One builds, another tests it on the real app, and I decide what ships.
-
-I also study how models fail. [My paper](https://arxiv.org/abs/2610.30997) shows that asking for "at least five" often gets you wrong answers.
-
-### `❯ what I work with`
-
-<p align="center">
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/tools-phone.svg">
-  <img src="assets/tools.svg" width="100%" alt="Agents: Claude Code, Codex, MCP, LangChain, CrewAI, Playwright. Models: Hugging Face, Qwen, Llama, Gemma, DeepSeek, vLLM. Cloud: Azure, Cloudflare, AWS, Docker, Convex, PostgreSQL. Apps: TypeScript, Python, React, Next.js, FastAPI, Rust.">
-</picture>
-</p>
+<p><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/tools-phone-dark.svg"><source media="(max-width: 620px), (min-width: 768px) and (max-width: 900px)" srcset="assets/tools-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="Tools I work with: Claude Code, Codex, MCP, LangChain, CrewAI, Hugging Face, Qwen, Llama, DeepSeek, vLLM, Azure, Cloudflare, AWS, Docker, Convex, PostgreSQL, TypeScript, Python, React, Next.js, FastAPI, Rust."></picture></p>

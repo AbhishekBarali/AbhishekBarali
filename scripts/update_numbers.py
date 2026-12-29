@@ -12,7 +12,6 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DIGITS = json.loads((ROOT / "scripts" / "digits.json").read_text(encoding="utf-8"))
 
 # label in the README -> card name
 CARDS = {
@@ -50,19 +49,6 @@ def app_downloads():
     return total
 
 
-def draw(number, x, y, size, max_width, align_right):
-    """Returns the number as shapes, so it looks the same on every computer."""
-    units = sum(DIGITS[c]["width"] for c in number)
-    scale = min(size, max_width * 1000 / units) / 1000
-    if align_right:
-        x -= units * scale
-    shapes, left = "", 0
-    for c in number:
-        shapes += f'<path transform="translate({left})" d="{DIGITS[c]["path"]}"/>'
-        left += DIGITS[c]["width"]
-    return f'<g id="number" fill="#fff" transform="translate({x:.2f} {y}) scale({scale:.5f} {-scale:.5f})">{shapes}</g>'
-
-
 def replace_once(pattern, new, text, where):
     text, count = re.subn(pattern, lambda _: new, text, flags=re.DOTALL)
     if count != 1:
@@ -85,16 +71,13 @@ def main():
         number = f"{now:,}"
         readme = replace_once(rf"[\d,]+ {label}", f"{number} {label}", readme, "README.md")
 
-        phone_x = 132 if card == "card-mini" else 126
-        for name, shape in (
-            (card, draw(number, 810, 106, 64, 226, align_right=True)),
-            (f"{card}-half", draw(number, 390, 58, 38, 240, align_right=True)),
-            (f"{card}-phone", draw(number, phone_x, 70, 50, 205, align_right=False)),
-        ):
-            path = ROOT / "assets" / f"{name}.svg"
-            if name.endswith("-half") and not path.exists():
-                continue  # the main project only has a full-width card
-            changes[path] = replace_once(r'<g id="number".*?</g>', shape, path.read_text(encoding="utf-8"), path.name)
+        pictures = sorted((ROOT / "assets").glob(f"{card}-*.svg"))
+        if not pictures:
+            sys.exit(f"No pictures found for {card}. Nothing was changed.")
+        for path in pictures:
+            changes[path] = replace_once(
+                r'(?<=<tspan id="number">)[\d,]+(?=</tspan>)', number, path.read_text(encoding="utf-8"), path.name
+            )
 
     changes[ROOT / "README.md"] = readme
     for path, text in changes.items():
