@@ -88,9 +88,12 @@ def main():
         phone_x = 132 if card == "card-mini" else 126
         for name, shape in (
             (card, draw(number, 810, 106, 64, 226, align_right=True)),
+            (f"{card}-half", draw(number, 390, 58, 38, 240, align_right=True)),
             (f"{card}-phone", draw(number, phone_x, 70, 50, 205, align_right=False)),
         ):
             path = ROOT / "assets" / f"{name}.svg"
+            if name.endswith("-half") and not path.exists():
+                continue  # the main project only has a full-width card
             changes[path] = replace_once(r'<g id="number".*?</g>', shape, path.read_text(encoding="utf-8"), path.name)
 
     changes[ROOT / "README.md"] = readme

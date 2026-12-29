@@ -15,27 +15,13 @@
 <a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills">
 <picture>
   <source media="(max-width: 767px)" srcset="assets/card-skills-phone.svg">
-  <img src="assets/card-skills.svg" width="100%" alt="awesome-gamedev-agent-skills: 19,049 GitHub stars, 2.7M skill installs. 82 skills for Claude Code, Codex and Cursor. Agents build a game, play it and improve it.">
+  <img src="assets/card-skills.svg" width="100%" alt="awesome-gamedev-agent-skills: 19,052 GitHub stars, 2.7M skill installs. 82 skills for Claude Code, Codex and Cursor. Agents build a game, play it and improve it.">
 </picture>
 </a>
 </p>
 
 <p align="center">
-<a href="https://huggingface.co/SpeakoFlow/speakoflow-mini">
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/card-mini-phone.svg">
-  <img src="assets/card-mini.svg" width="100%" alt="SpeakoFlow Mini: 48,406 model downloads. A 0.8B model I fine-tuned to clean up speech. It beats a model 11 times its size at this task.">
-</picture>
-</a>
-</p>
-
-<p align="center">
-<a href="https://github.com/AbhishekBarali/SpeakoFlow">
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/card-speakoflow-phone.svg">
-  <img src="assets/card-speakoflow.svg" width="100%" alt="SpeakoFlow: 9,216 app downloads. A voice agent for Windows, macOS and Linux that can read your screen, search the web, take meeting notes and write in any app.">
-</picture>
-</a>
+<a href="https://huggingface.co/SpeakoFlow/speakoflow-mini"><picture><source media="(max-width: 767px)" srcset="assets/card-mini-phone.svg"><source media="(max-width: 1299px)" srcset="assets/card-mini.svg"><img src="assets/card-mini-half.svg" alt="SpeakoFlow Mini: 48,406 model downloads. A 0.8B model I fine-tuned to clean up speech. It beats a model 11 times its size at this task."></picture></a><a href="https://github.com/AbhishekBarali/SpeakoFlow"><picture><source media="(max-width: 767px)" srcset="assets/card-speakoflow-phone.svg"><source media="(max-width: 1299px)" srcset="assets/card-speakoflow.svg"><img src="assets/card-speakoflow-half.svg" alt="SpeakoFlow: 9,216 app downloads. A voice agent for Windows, macOS and Linux that can read your screen, search the web, take meeting notes and write in any app."></picture></a>
 </p>
 
 ### `❯ how I work`
