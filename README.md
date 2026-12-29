@@ -15,7 +15,7 @@
 <a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills">
 <picture>
   <source media="(max-width: 767px)" srcset="assets/card-skills-phone.svg">
-  <img src="assets/card-skills.svg" width="100%" alt="awesome-gamedev-agent-skills: 19,044 GitHub stars, 2.7M skill installs. 82 skills for Claude Code, Codex and Cursor. Agents build a game, play it and improve it.">
+  <img src="assets/card-skills.svg" width="100%" alt="awesome-gamedev-agent-skills: 19,049 GitHub stars, 2.7M skill installs. 82 skills for Claude Code, Codex and Cursor. Agents build a game, play it and improve it.">
 </picture>
 </a>
 </p>
@@ -33,7 +33,7 @@
 <a href="https://github.com/AbhishekBarali/SpeakoFlow">
 <picture>
   <source media="(max-width: 767px)" srcset="assets/card-speakoflow-phone.svg">
-  <img src="assets/card-speakoflow.svg" width="100%" alt="SpeakoFlow: 9,208 app downloads. A voice agent for Windows, macOS and Linux that can read your screen, search the web, take meeting notes and write in any app.">
+  <img src="assets/card-speakoflow.svg" width="100%" alt="SpeakoFlow: 9,216 app downloads. A voice agent for Windows, macOS and Linux that can read your screen, search the web, take meeting notes and write in any app.">
 </picture>
 </a>
 </p>
